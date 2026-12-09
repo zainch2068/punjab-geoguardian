@@ -1,0 +1,4 @@
+Map,Points checked,Correct,Incorrect,Accuracy (%),Kappa
+Land cover 2019,74,54,20,73.0,0.573
+Land cover 2025,74,42,32,56.8,0.307
+Veg → Built-up conversion,15,5,10,33.3,

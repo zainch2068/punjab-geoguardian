@@ -1,0 +1,11 @@
+earthengine-api
+geemap
+folium
+numpy
+pandas
+matplotlib
+pillow
+requests
+scikit-learn
+geopandas
+streamlit

@@ -1,0 +1,75 @@
+Point ID,Latitude,Longitude,Actual Class,Predicted Class,Correct / Incorrect,Actual 2019,Predicted 2019,Correct 2019,Notes
+V1,31.3958,74.25461,Other,Built-up,Incorrect,Other,Built-up,Incorrect,Other reason – Water Tanker tower there in the plot
+V2,31.43982,74.32261,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V3,31.32403,74.27913,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Seasonal crop / fallow field
+V4,31.3199,74.22918,Built-up,Other,Incorrect,Built-up,Other,Incorrect,Bare soil confused with built-up
+V5,31.43264,74.22442,Other,Vegetation,Incorrect,Other,Vegetation,Incorrect,Bare soil confused with built-up
+V6,31.43946,74.24958,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V7,31.41467,74.24544,Other,Other,Correct,Other,Other,Correct,Tree-covered housing
+V8,31.38062,74.33635,Other,Other,Correct,Built-up,Built-up,Correct,Bare soil confused with built-up
+V9,31.31891,74.23844,Built-up,Built-up,Correct,Built-up,Other,Incorrect,
+V10,31.34667,74.32935,Other,Built-up,Incorrect,Vegetation,Vegetation,Correct,Construction site / graded plot
+V11,31.32942,74.29764,Built-up,Other,Incorrect,Built-up,Built-up,Correct,
+V12,31.3269,74.33249,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V13,31.3269,74.2573,Built-up,Vegetation,Incorrect,Built-up,Other,Incorrect,Bare soil confused with built-up
+V14,31.38817,74.28272,Other,Built-up,Incorrect,Other,Built-up,Incorrect,Bare soil confused with built-up
+V15,31.38287,74.27653,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V16,31.33355,74.25667,Vegetation,Built-up,Incorrect,Vegetation,Vegetation,Correct,
+V17,31.32529,74.28928,Vegetation,Built-up,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V18,31.31379,74.28623,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V19,31.34173,74.34309,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V20,31.4126,74.24392,Built-up,Built-up,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V21,31.39338,74.29835,Other,Other,Correct,Other,Other,Correct,Clear / obvious
+V22,31.32062,74.25488,Vegetation,Other,Incorrect,Vegetation,Built-up,Incorrect,Clear / obvious
+V23,31.30472,74.32099,Other,Other,Correct,Other,Built-up,Incorrect,Clear / obvious
+V24,31.31999,74.24068,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V25,31.42761,74.34875,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V26,31.34577,74.23889,Other,Built-up,Incorrect,Vegetation,Vegetation,Correct,Bare soil confused with built-up
+V27,31.33993,74.24958,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V28,31.33355,74.27473,Built-up,Other,Incorrect,Built-up,Built-up,Correct,Clear / obvious
+V29,31.42886,74.34641,Built-up,Other,Incorrect,Built-up,Other,Incorrect,Clear / obvious
+V30,31.34271,74.3386,Built-up,Built-up,Correct,Vegetation,Vegetation,Correct,
+V32,31.30436,74.28425,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V33,31.34397,74.27796,Vegetation,Built-up,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V34,31.30337,74.2361,Other,Built-up,Incorrect,Vegetation,Vegetation,Correct,Bare soil confused with built-up
+V35,31.39751,74.35136,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V36,31.35071,74.35261,Other,Built-up,Incorrect,Vegetation,Vegetation,Correct,Construction site / graded plot
+V37,31.43533,74.32701,Built-up,Built-up,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V38,31.43219,74.31165,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V39,31.3075,74.28138,Vegetation,Built-up,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V40,31.41593,74.32369,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V41,31.33014,74.26745,Other,Vegetation,Incorrect,Other,Other,Correct,Clear / obvious
+V42,31.4179,74.22721,Other,Other,Correct,Other,Other,Correct,Bare soil confused with built-up
+V43,31.31568,74.35216,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V44,31.42734,74.33707,Built-up,Built-up,Correct,Built-up,Vegetation,Incorrect,Clear / obvious
+V45,31.42904,74.25712,Built-up,Other,Incorrect,Built-up,Other,Incorrect,Bare soil confused with built-up
+V46,31.34065,74.24553,Built-up,Built-up,Correct,Vegetation,Vegetation,Correct,Bare soil confused with built-up
+V47,31.36688,74.27042,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V48,31.38044,74.24688,Built-up,Other,Incorrect,Built-up,Other,Incorrect,
+V49,31.37263,74.26718,Built-up,Other,Incorrect,Built-up,Built-up,Correct,
+V50,31.33445,74.35252,Built-up,Vegetation,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V51,31.319,74.24077,Built-up,Other,Incorrect,Built-up,Other,Incorrect,Clear / obvious
+V52,31.30723,74.33977,Built-up,Other,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V53,31.31352,74.32378,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V54,31.38952,74.3395,Built-up,Other,Incorrect,Built-up,Built-up,Correct,Clear / obvious
+V55,31.34307,74.26916,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V56,31.30597,74.23745,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V57,31.34137,74.24679,Built-up,Other,Incorrect,Vegetation,Other,Incorrect,
+V58,31.3888,74.22245,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,
+V59,31.41817,74.28748,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V60,31.30507,74.33842,Other,Built-up,Incorrect,Vegetation,Vegetation,Correct,Clear / obvious
+V61,31.38341,74.305,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V62,31.42841,74.25838,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V63,31.42518,74.34722,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V64,31.31702,74.28111,Built-up,Other,Incorrect,Built-up,Other,Incorrect,Clear / obvious
+V65,31.38709,74.33393,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious
+V66,31.39967,74.31569,Built-up,Built-up,Correct,Built-up,Other,Incorrect,Clear / obvious
+V67,31.30723,74.23296,Built-up,Built-up,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V68,31.39634,74.28991,Built-up,Vegetation,Incorrect,Built-up,Other,Incorrect,Clear / obvious
+V69,31.43821,74.30509,Built-up,Other,Incorrect,Built-up,Vegetation,Incorrect,Clear / obvious
+V70,31.37362,74.26494,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V71,31.3923,74.33671,Built-up,Built-up,Correct,Vegetation,Built-up,Incorrect,Bare soil confused with built-up
+V72,31.32726,74.32315,Vegetation,Vegetation,Correct,Vegetation,Vegetation,Correct,Clear / obvious
+V73,31.43955,74.33321,Vegetation,Other,Incorrect,Vegetation,Other,Incorrect,Clear / obvious
+V74,31.41323,74.24122,Other,Vegetation,Incorrect,Other,Other,Correct,Clear / obvious
+V75,31.37874,74.24616,Built-up,Built-up,Correct,Built-up,Built-up,Correct,Clear / obvious

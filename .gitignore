@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.zip
+.DS_Store
+Thumbs.db
+# first labelling attempt, discarded (labels did not match imagery)
+data/training_samples_OLD_misaligned.csv
+# internship brief (not for public repo)
+AIRI Team PITB AI Internship Task 3.pdf

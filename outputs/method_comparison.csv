@@ -1,0 +1,3 @@
+Method,Accuracy (%),Kappa
+Rule baseline (NDVI/NDBI),71.2,0.555
+Random Forest,65.4,0.462

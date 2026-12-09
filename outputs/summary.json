@@ -1,0 +1,120 @@
+{
+  "aoi_name": "Lahore – Raiwind Road peri-urban belt",
+  "aoi_bounds": [
+    74.22,
+    31.3,
+    74.36,
+    31.44
+  ],
+  "year_old": 2019,
+  "year_new": 2025,
+  "season": "Feb–Mar",
+  "method": "Rule baseline",
+  "aoi_km2": 206.92,
+  "conv_km2": 12.22,
+  "o2b_km2": 12.37,
+  "conv_pct_aoi": 5.9,
+  "conv_pct_veg": 13.6,
+  "class_area": [
+    {
+      "Class": "Vegetation",
+      "2019 (sq. km)": 89.98,
+      "2025 (sq. km)": 79.33,
+      "2019 (%)": 43.5,
+      "2025 (%)": 38.3,
+      "Change (sq. km)": -10.65
+    },
+    {
+      "Class": "Built-up",
+      "2019 (sq. km)": 71.25,
+      "2025 (sq. km)": 81.4,
+      "2019 (%)": 34.4,
+      "2025 (%)": 39.3,
+      "Change (sq. km)": 10.15
+    },
+    {
+      "Class": "Other",
+      "2019 (sq. km)": 45.52,
+      "2025 (sq. km)": 46.01,
+      "2019 (%)": 22.0,
+      "2025 (%)": 22.2,
+      "Change (sq. km)": 0.49
+    }
+  ],
+  "validation": [
+    {
+      "Map": "Land cover 2019",
+      "Points checked": 74,
+      "Correct": 54,
+      "Incorrect": 20,
+      "Accuracy (%)": 73.0,
+      "Kappa": 0.573
+    },
+    {
+      "Map": "Land cover 2025",
+      "Points checked": 74,
+      "Correct": 42,
+      "Incorrect": 32,
+      "Accuracy (%)": 56.8,
+      "Kappa": 0.307
+    },
+    {
+      "Map": "Veg → Built-up conversion",
+      "Points checked": 15,
+      "Correct": 5,
+      "Incorrect": 10,
+      "Accuracy (%)": 33.3,
+      "Kappa": null
+    }
+  ],
+  "top_hotspot": {
+    "lat": 31.34929,
+    "lon": 74.34292,
+    "conv_ha": 40.17
+  },
+  "legends": {
+    "ndvi": {
+      "min": -0.2,
+      "max": 0.8,
+      "palette": [
+        "#a50026",
+        "#f46d43",
+        "#fee08b",
+        "#d9ef8b",
+        "#66bd63",
+        "#006837"
+      ]
+    },
+    "ndbi": {
+      "min": -0.4,
+      "max": 0.3,
+      "palette": [
+        "#313695",
+        "#74add1",
+        "#ffffbf",
+        "#f46d43",
+        "#a50026"
+      ]
+    },
+    "hotspots": {
+      "min": 0,
+      "max": 40.17,
+      "palette": [
+        "#ffffb2",
+        "#fecc5c",
+        "#fd8d3c",
+        "#f03b20",
+        "#bd0026"
+      ]
+    },
+    "class": {
+      "Vegetation": "#2e7d32",
+      "Built-up": "#d32f2f",
+      "Other": "#fbc02d"
+    },
+    "change": {
+      "Vegetation → Built-up": "#ff0000",
+      "Other → Built-up": "#ff9800"
+    }
+  }
+}

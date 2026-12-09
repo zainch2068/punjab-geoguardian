@@ -1,0 +1,38 @@
+Location / Point,Expected Result,Model Result,Error Type,Possible Reason
+"V1 (31.3958, 74.2546)",Other → Other,Built-up → Built-up,False built-up,Other reason – Water Tanker tower there in the plot
+"V4 (31.3199, 74.2292)",Built-up → Built-up,Other → Other,Missed urban area,Bare soil confused with built-up
+"V5 (31.4326, 74.2244)",Other → Other,Vegetation → Vegetation,Wrong class,Bare soil confused with built-up
+"V9 (31.3189, 74.2384)",Built-up → Built-up,Other → Built-up,Wrong class,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V10 (31.3467, 74.3293)",Vegetation → Other,Vegetation → Built-up,False conversion,Construction site / graded plot
+"V11 (31.3294, 74.2976)",Built-up → Built-up,Built-up → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V13 (31.3269, 74.2573)",Built-up → Built-up,Other → Vegetation,Missed urban area,Bare soil confused with built-up
+"V14 (31.3882, 74.2827)",Other → Other,Built-up → Built-up,False built-up,Bare soil confused with built-up
+"V16 (31.3336, 74.2567)",Vegetation → Vegetation,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V17 (31.3253, 74.2893)",Vegetation → Vegetation,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V22 (31.3206, 74.2549)",Vegetation → Vegetation,Built-up → Other,Wrong class,Seasonal crop / fallow field with low NDVI in Feb–Mar (suggested)
+"V23 (31.3047, 74.3210)",Other → Other,Built-up → Other,Wrong class,"Bare / dry soil has high NDBI, similar to built-up (suggested)"
+"V26 (31.3458, 74.2389)",Vegetation → Other,Vegetation → Built-up,False conversion,Bare soil confused with built-up
+"V28 (31.3336, 74.2747)",Built-up → Built-up,Built-up → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V29 (31.4289, 74.3464)",Built-up → Built-up,Other → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V33 (31.3440, 74.2780)",Vegetation → Vegetation,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V34 (31.3034, 74.2361)",Vegetation → Other,Vegetation → Built-up,False conversion,Bare soil confused with built-up
+"V36 (31.3507, 74.3526)",Vegetation → Other,Vegetation → Built-up,False conversion,Construction site / graded plot
+"V39 (31.3075, 74.2814)",Vegetation → Vegetation,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V41 (31.3301, 74.2675)",Other → Other,Other → Vegetation,Wrong class,Seasonal grass or weeds on bare land (suggested)
+"V44 (31.4273, 74.3371)",Built-up → Built-up,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V45 (31.4290, 74.2571)",Built-up → Built-up,Other → Other,Missed urban area,Bare soil confused with built-up
+"V48 (31.3804, 74.2469)",Built-up → Built-up,Other → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V49 (31.3726, 74.2672)",Built-up → Built-up,Built-up → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V50 (31.3344, 74.3525)",Vegetation → Built-up,Vegetation → Vegetation,Missed change,"Construction still at bare/graded stage, mapped as Other; mixed pixels (suggested)"
+"V51 (31.3190, 74.2408)",Built-up → Built-up,Other → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V52 (31.3072, 74.3398)",Vegetation → Built-up,Vegetation → Other,Missed change,"Construction still at bare/graded stage, mapped as Other; mixed pixels (suggested)"
+"V54 (31.3895, 74.3395)",Built-up → Built-up,Built-up → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V57 (31.3414, 74.2468)",Vegetation → Built-up,Other → Other,Missed change,"Construction still at bare/graded stage, mapped as Other; mixed pixels (suggested)"
+"V60 (31.3051, 74.3384)",Vegetation → Other,Vegetation → Built-up,False conversion,Field fallow/dry in 2025 or bare soil classed as built-up (suggested)
+"V64 (31.3170, 74.2811)",Built-up → Built-up,Other → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V66 (31.3997, 74.3157)",Built-up → Built-up,Other → Built-up,Wrong class,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V68 (31.3963, 74.2899)",Built-up → Built-up,Other → Vegetation,Missed urban area,Tree-covered housing or gardens give high NDVI (suggested)
+"V69 (31.4382, 74.3051)",Built-up → Built-up,Vegetation → Other,Missed urban area,Graded plots / sparse new buildings look like bare land at 10 m; high-res image may be newer than Mar 2025 (suggested)
+"V71 (31.3923, 74.3367)",Vegetation → Built-up,Built-up → Built-up,Missed change,Bare soil confused with built-up
+"V73 (31.4396, 74.3332)",Vegetation → Vegetation,Other → Other,Wrong class,Seasonal crop / fallow field with low NDVI in Feb–Mar (suggested)
+"V74 (31.4132, 74.2412)",Other → Other,Other → Vegetation,Wrong class,Seasonal grass or weeds on bare land (suggested)
